@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Ayat</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;font-family:Arial;background:linear-gradient(135deg,#ff7eb3,#7f7fd5)}
+.wrap{position:relative;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff}
+.card{z-index:2;padding:30px}
+h1{font-size:56px;animation:glow 2s infinite alternate}
+h2{font-size:30px}
+p{font-size:22px}
+.balloon,.heart,.star{position:absolute;animation:up linear infinite}
+.balloon{width:28px;height:36px;border-radius:50%;background:#fff}
+.balloon:after{content:'';position:absolute;left:13px;top:36px;width:2px;height:25px;background:#fff}
+.heart{color:#ff2d55;font-size:24px}
+.star{color:#fff;font-size:14px;animation:twinkle 2s infinite}
+@keyframes up{from{transform:translateY(110vh)}to{transform:translateY(-20vh)}}
+@keyframes glow{from{text-shadow:0 0 8px #fff}to{text-shadow:0 0 30px #ffd700}}
+@keyframes twinkle{50%{opacity:.2;transform:scale(1.8)}}
+footer{position:absolute;bottom:18px;width:100%;text-align:center;font-size:22px}
+</style></head><body><div class="wrap"><div class="card">
+<h1>🎉 Happy Birthday Ayat 🎂</h1>
+<h2>May your smile always shine brighter than the stars. ✨</h2>
+<p>Wishing you happiness, success, laughter and unforgettable memories. 💖</p>
+<p>Have the most beautiful birthday ever! 🌸</p>
+</div><footer>Made with ❤️ by <b>Akash</b></footer></div>
+<script>
+function add(cls,txt,n){
+ for(let i=0;i<n;i++){
+ let e=document.createElement('div');e.className=cls;e.innerHTML=txt;
+ e.style.left=Math.random()*100+'vw';
+ e.style.animationDuration=(5+Math.random()*7)+'s';
+ e.style.animationDelay=(-Math.random()*10)+'s';
+ e.style.fontSize=(12+Math.random()*20)+'px';
+ if(cls==='balloon')e.style.background=`hsl(${Math.random()*360},80%,70%)`;
+ document.body.appendChild(e);
+ }}
+add('heart','❤',35);add('star','✦',60);add('balloon','',18);
+</script></body></html>
